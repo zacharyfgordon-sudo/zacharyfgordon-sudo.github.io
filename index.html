@@ -1,5 +1,7 @@
 <!doctype html>
-<!-- Public homepage. Stealth: app name, one sentence, contact, privacy link. Nothing else. -->
+<!-- Public homepage. Kept short (stealth), but Google's OAuth verification needs the homepage to
+     say what the app does and why it asks for Google data, and to link the privacy policy and
+     terms (2026-12-16). -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -13,6 +15,7 @@
            font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     main { max-width: 560px; margin: 0 auto; padding: 72px 16px 40px; }
     h1 { font-size: 40px; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 28px 0 8px; }
     p { margin: 0 0 12px; }
     .muted { color: var(--muted); font-size: 15px; }
     a { color: inherit; }
@@ -21,10 +24,26 @@
 <body>
 <main>
   <h1>Orbit</h1>
-  <p>Orbit is a private contacts app that keeps your relationships in one place on your devices.</p>
+  <p>Orbit is a private contacts app for Mac and iPhone that keeps your relationships in one place
+  on your devices.</p>
+  <p>It builds a private list of the people you know from the sources you choose to connect, so
+  you can remember who someone is, what you talked about and when you last spoke, and ask about
+  the people you know in plain language.</p>
+  <h2>How Orbit uses your Google account</h2>
+  <p>If you connect a Google account, Orbit asks Google for read-only access to your Gmail, your
+  Google Contacts and your Google Calendar, and your email address. Orbit reads them to add your
+  contacts and the people you email and meet to your private list, to let you search your own
+  email and ask Orbit about it, to add emailed calendar invites to your calendar in Orbit, and to
+  import the data exports you ask other services for when their “your data is ready” email
+  arrives. What Orbit reads is stored in an encrypted database on your own devices. Orbit never
+  sends, changes or deletes anything in your Google account, never sells your data or uses it for
+  ads, and never uses it to train AI models. Details are in the
+  <a href="/privacy/">Privacy Policy</a>.</p>
   <p class="muted">
+    Social Connectors ·
     <a href="mailto:socialconnectorss@gmail.com">socialconnectorss@gmail.com</a> ·
-    <a href="/privacy/">Privacy policy</a>
+    <a href="/privacy/">Privacy Policy</a> ·
+    <a href="/terms/">Terms of Service</a>
   </p>
 </main>
 </body>
